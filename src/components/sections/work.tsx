@@ -11,7 +11,7 @@ export function Work() {
     <Section
       id="work"
       title="Work"
-      lead="Four years across university IT, a trading platform and a central bank — support, infrastructure and, increasingly, the code itself."
+      lead="From university IT and a central bank graduate program to running Microsoft 365, identity and networks for a law firm — support, infrastructure and, increasingly, the code itself."
     >
       <motion.ol
         variants={stagger(0.1)}

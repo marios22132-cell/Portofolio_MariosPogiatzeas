@@ -1,10 +1,10 @@
 "use client";
 
 import { motion } from "motion/react";
-import { BadgeCheck, GraduationCap, Languages } from "lucide-react";
+import { BadgeCheck, GraduationCap, Languages, Trophy } from "lucide-react";
 
 import { Section } from "@/components/section";
-import { CERTIFICATIONS, EDUCATION, LANGUAGES, SKILLS } from "@/lib/content";
+import { ADDITIONAL_INFO, CERTIFICATIONS, EDUCATION, LANGUAGES, SKILLS } from "@/lib/content";
 import { VIEWPORT, fadeUp, stagger } from "@/lib/motion";
 
 export function About() {
@@ -12,7 +12,7 @@ export function About() {
     <Section
       id="about"
       title="About"
-      lead="I started in enterprise IT — four years keeping university systems and a trading floor running, administering Windows, Azure and Active Directory under SLA pressure."
+      lead="I started in IT support — keeping university systems running, then administering Entra ID, Intune and office networks, always working to strict SLAs."
     >
       <motion.div
         variants={stagger(0.1)}
@@ -63,6 +63,7 @@ export function About() {
                 <p className="font-medium">{EDUCATION.degree}</p>
                 <p className="mt-1 text-accent">{EDUCATION.school}</p>
                 <p className="mt-1 text-sm text-muted">{EDUCATION.faculty}</p>
+                <p className="mt-1 text-sm text-muted">{EDUCATION.period}</p>
                 <p className="mt-4 border-t border-border pt-4 text-sm leading-relaxed text-muted">
                   <span className="font-medium text-foreground">Thesis — </span>
                   {EDUCATION.thesis}
@@ -101,6 +102,24 @@ export function About() {
                       className="absolute top-3 left-0 h-px w-3.5 bg-accent/50"
                     />
                     {language}
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div>
+              <h3 className="flex items-center gap-2 font-display text-lg font-semibold">
+                <Trophy className="size-5 text-accent" aria-hidden="true" />
+                Beyond Work
+              </h3>
+              <ul className="mt-5 space-y-3">
+                {ADDITIONAL_INFO.map((item) => (
+                  <li key={item} className="relative pl-6 text-muted">
+                    <span
+                      aria-hidden="true"
+                      className="absolute top-3 left-0 h-px w-3.5 bg-accent/50"
+                    />
+                    {item}
                   </li>
                 ))}
               </ul>
