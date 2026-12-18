@@ -109,6 +109,14 @@ export const PROJECTS: Project[] = [
     note: "Internal tool — not publicly available",
   },
   {
+    title: "DishAI",
+    context: "SaaS web app · Live",
+    description:
+      "A QR menu platform for restaurants with an AI assistant that recommends dishes and issues server-validated coupons, plus an admin panel with photo-to-menu import and automatic translation into five languages.",
+    tech: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "OpenRouter", "Zod", "Turborepo"],
+    demo: "https://dish-ai-rouge.vercel.app",
+  },
+  {
     title: "Kanaria Developers",
     context: "Corporate website · Live",
     description:
